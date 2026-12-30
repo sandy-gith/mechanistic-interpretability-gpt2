@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model downloads and checkpoints
+models/
+checkpoints/
+*.pt
+*.pth
+*.safetensors
+
+# Generated experiment outputs
+results/**/*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
